@@ -1,0 +1,1 @@
+{"type": "data_source", "id": "113578ba-06ad-44b7-8d87-abe4b8c842d9", "name": "WhatsApp line", "provider": "whatsapp", "webhook_delivery": "direct", "config": {"phone_number_id": "15550001111", "allowed_senders": ["972500000000"]}, "owner": "agent-2df7c60d-81a0-4fe4-be2f-5633f8e65340"}
