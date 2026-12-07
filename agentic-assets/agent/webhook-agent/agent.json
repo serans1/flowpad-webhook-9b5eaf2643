@@ -1,0 +1,1 @@
+{"type": "agent", "id": "2df7c60d-81a0-4fe4-be2f-5633f8e65340", "name": "webhook-agent", "title": "Webhook agent", "worker_type": "claude", "enabled": false, "requirements": [{"kind": "credential", "name": "whatsapp", "vars": ["FLOW_WHATSAPP_SECRET"], "derived": true, "used_by": ["WhatsApp line"]}]}
